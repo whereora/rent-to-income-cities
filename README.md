@@ -17,6 +17,7 @@ Figures as of 26 December 2026. The live report may have changed since then.
 
 - **Rent is for the city, but pay is the national average.** Pay in large cities is often higher.
 - **Countries measure rent differently.** Some publish asking prices, some publish new contracts, and some include people who have rented for years (for example Japan, Mexico City, the United States and the United Kingdom). The column `rent_covers` says which.
+- **31 cities, mostly European capitals, use one Eurostat survey of estate agents.** It covers unfurnished flats of good to very good quality in good residential areas, without utilities. Typical rents there can be lower, so these shares are on the high side. Look for `selected areas` in `rent_covers`.
 - **Years differ.** Japanese rents are from 2023. See `rent_year` and `pay_year`.
 - **36 of the 109 cities are in the United States**, so the overall median leans towards the US.
 
